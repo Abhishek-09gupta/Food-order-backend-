@@ -1,0 +1,1092 @@
+{
+  "users": [
+    {
+      "id": 1784452009486,
+      "name": "Abhishek Gupta",
+      "email": "bholu121gupta@gmail.com",
+      "passwordHash": "$2b$10$mciqVuYqV4B1SnSkIfVsbe.BA.VlV5xybdDd0Zt2ED0/NZf98C9aq",
+      "createdAt": "2026-07-19T09:06:49.486Z"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Indian",
+      "cuisine": "Indian",
+      "rating": 4.2,
+      "time": "21-41 min",
+      "emoji": "🍛"
+    },
+    {
+      "id": 2,
+      "name": "Chinese",
+      "cuisine": "Chinese",
+      "rating": 4.4,
+      "time": "27-37 min",
+      "emoji": "🥡"
+    },
+    {
+      "id": 3,
+      "name": "French",
+      "cuisine": "French",
+      "rating": 4.3,
+      "time": "38-48 min",
+      "emoji": "🥐"
+    },
+    {
+      "id": 4,
+      "name": "Russian",
+      "cuisine": "Russian",
+      "rating": 4.6,
+      "time": "37-47 min",
+      "emoji": "🥟"
+    },
+    {
+      "id": 5,
+      "name": "American",
+      "cuisine": "American",
+      "rating": 4.1,
+      "time": "20-35 min",
+      "emoji": "🍔"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": 52956,
+      "name": "Chicken Congee",
+      "cat": "Chicken",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53367,
+      "name": "Chicken Fried Rice",
+      "cat": "Chicken",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53365,
+      "name": "Chinese Orange Chicken",
+      "cat": "Chicken",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53372,
+      "name": "Chinese Tomato Egg Stir Fry",
+      "cat": "Vegetarian",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg",
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 52955,
+      "name": "Egg Drop Soup",
+      "cat": "Vegetarian",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53370,
+      "name": "Egg Foo Young",
+      "cat": "Seafood",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/47y6ii1765658818.jpg",
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 52951,
+      "name": "General Tsos Chicken",
+      "cat": "Chicken",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 52945,
+      "name": "Kung Pao Chicken",
+      "cat": "Chicken",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/1525872624.jpg",
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 52946,
+      "name": "Kung Po Prawns",
+      "cat": "Seafood",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/1525873040.jpg",
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53377,
+      "name": "Napa Cabbage with Dried Shrimp",
+      "cat": "Seafood",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 52953,
+      "name": "Shrimp Chow Fun",
+      "cat": "Seafood",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/1529445434.jpg",
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53077,
+      "name": "Cabbage Soup (Shchi)",
+      "cat": "Vegetarian",
+      "restId": 4,
+      "rest": "Russian",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/60oc3k1699009846.jpg",
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53079,
+      "name": "Fish Soup (Ukha)",
+      "cat": "Seafood",
+      "restId": 4,
+      "rest": "Russian",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/7n8su21699013057.jpg",
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53081,
+      "name": "Potato Salad (Olivier Salad)",
+      "cat": "Vegetarian",
+      "restId": 4,
+      "rest": "Russian",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/ebvuir1699013665.jpg",
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53082,
+      "name": "Strawberries Romanoff",
+      "cat": "Dessert",
+      "restId": 4,
+      "rest": "Russian",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/oe8rg51699014028.jpg",
+      "emoji": "🍰",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53376,
+      "name": "Sweet and Sour Chicken",
+      "cat": "Chicken",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/arzs741766434335.jpg",
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53375,
+      "name": "Shrimp With Snow Peas",
+      "cat": "Seafood",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53368,
+      "name": "Singapore Noodles with Shrimp",
+      "cat": "Seafood",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/f3cxnc1765656994.jpg",
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53374,
+      "name": "Sichuan Eggplant",
+      "cat": "Vegetarian",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/1oz4nb1765687990.jpg",
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53371,
+      "name": "Sichuan Style Stir-Fried Chinese Long Beans",
+      "cat": "Vegetarian",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 53369,
+      "name": "Silken Tofu with Sesame Soy Sauce",
+      "cat": "Vegetarian",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 149,
+      "rating": 3.8,
+      "image": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "source": "themealdb"
+    },
+    {
+      "id": 1022,
+      "name": "Butter Chicken",
+      "cat": "Chicken",
+      "restId": 1,
+      "rest": "Indian",
+      "price": 289,
+      "rating": 4.5,
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1024,
+      "name": "Chicken Biryani",
+      "cat": "Chicken",
+      "restId": 1,
+      "rest": "Indian",
+      "price": 319,
+      "rating": 4.6,
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1026,
+      "name": "Vegetable Korma",
+      "cat": "Vegetarian",
+      "restId": 1,
+      "rest": "Indian",
+      "price": 259,
+      "rating": 4.3,
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1028,
+      "name": "Paneer Tikka",
+      "cat": "Vegetarian",
+      "restId": 1,
+      "rest": "Indian",
+      "price": 279,
+      "rating": 4.7,
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1615937691194-97dbd3f3f1a4?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1030,
+      "name": "Mango Kulfi",
+      "cat": "Dessert",
+      "restId": 1,
+      "rest": "Indian",
+      "price": 149,
+      "rating": 4.4,
+      "emoji": "🍰",
+      "veg": true,
+      "popular": false,
+      "image": "https://images.unsplash.com/photo-1574484284002-952d924569dd?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1033,
+      "name": "General Tso's Chicken",
+      "cat": "Chicken",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 309,
+      "rating": 4.5,
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "image": "",
+      "source": "fallback"
+    },
+    {
+      "id": 1035,
+      "name": "Hot & Sour Soup",
+      "cat": "Seafood",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 189,
+      "rating": 4.3,
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1037,
+      "name": "Vegetable Fried Rice",
+      "cat": "Vegetarian",
+      "restId": 2,
+      "rest": "Chinese",
+      "price": 229,
+      "rating": 4.4,
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1039,
+      "name": "Tiramisu",
+      "cat": "Dessert",
+      "restId": 3,
+      "rest": "French",
+      "price": 199,
+      "rating": 4.7,
+      "emoji": "🍰",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea4a1b2?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1041,
+      "name": "Coq au Vin",
+      "cat": "Chicken",
+      "restId": 3,
+      "rest": "French",
+      "price": 349,
+      "rating": 4.8,
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1043,
+      "name": "French Onion Soup",
+      "cat": "Vegetarian",
+      "restId": 3,
+      "rest": "French",
+      "price": 219,
+      "rating": 4.2,
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1045,
+      "name": "Crème Brûlée",
+      "cat": "Dessert",
+      "restId": 3,
+      "rest": "French",
+      "price": 189,
+      "rating": 4.6,
+      "emoji": "🍰",
+      "veg": true,
+      "popular": false,
+      "image": "",
+      "source": "fallback"
+    },
+    {
+      "id": 1047,
+      "name": "Borscht",
+      "cat": "Vegetarian",
+      "restId": 4,
+      "rest": "Russian",
+      "price": 229,
+      "rating": 4.3,
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1049,
+      "name": "Beef Stroganoff",
+      "cat": "Chicken",
+      "restId": 4,
+      "rest": "Russian",
+      "price": 329,
+      "rating": 4.4,
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1559847844-5315695d273d?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1051,
+      "name": "Pelmeni",
+      "cat": "Seafood",
+      "restId": 4,
+      "rest": "Russian",
+      "price": 279,
+      "rating": 4.5,
+      "emoji": "🦐",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1053,
+      "name": "Apple Pie",
+      "cat": "Dessert",
+      "restId": 5,
+      "rest": "American",
+      "price": 169,
+      "rating": 4.6,
+      "emoji": "🍰",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1055,
+      "name": "Classic Cheeseburger",
+      "cat": "Chicken",
+      "restId": 5,
+      "rest": "American",
+      "price": 249,
+      "rating": 4.5,
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1057,
+      "name": "Chicken Caesar Wrap",
+      "cat": "Chicken",
+      "restId": 5,
+      "rest": "American",
+      "price": 239,
+      "rating": 4.3,
+      "emoji": "🍗",
+      "veg": false,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1059,
+      "name": "French Toast",
+      "cat": "Breakfast",
+      "restId": 5,
+      "rest": "American",
+      "price": 179,
+      "rating": 4.4,
+      "emoji": "🍳",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1061,
+      "name": "Pancakes",
+      "cat": "Breakfast",
+      "restId": 5,
+      "rest": "American",
+      "price": 159,
+      "rating": 4.3,
+      "emoji": "🍳",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1063,
+      "name": "Veggie Omelette",
+      "cat": "Breakfast",
+      "restId": 1,
+      "rest": "Indian",
+      "price": 199,
+      "rating": 4.2,
+      "emoji": "🍳",
+      "veg": true,
+      "popular": false,
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1065,
+      "name": "Mushroom Ravioli",
+      "cat": "Vegetarian",
+      "restId": 3,
+      "rest": "French",
+      "price": 269,
+      "rating": 4.5,
+      "emoji": "🥗",
+      "veg": true,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1516100882582-96c3a05fe590?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    },
+    {
+      "id": 1067,
+      "name": "Saffron Rice Pudding",
+      "cat": "Dessert",
+      "restId": 1,
+      "rest": "Indian",
+      "price": 169,
+      "rating": 4.4,
+      "emoji": "🍰",
+      "veg": true,
+      "popular": false,
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80",
+      "source": "fallback"
+    }
+  ],
+  "categories": [
+    {
+      "id": "Chicken",
+      "name": "Chicken",
+      "icon": "🍗"
+    },
+    {
+      "id": "Seafood",
+      "name": "Seafood",
+      "icon": "🦐"
+    },
+    {
+      "id": "Vegetarian",
+      "name": "Vegetarian",
+      "icon": "🥗"
+    },
+    {
+      "id": "Dessert",
+      "name": "Dessert",
+      "icon": "🍰"
+    },
+    {
+      "id": "Breakfast",
+      "name": "Breakfast",
+      "icon": "🍳"
+    }
+  ],
+  "carts": {
+    "guest:g_72oamldc1zmmrqlm8c2": [
+      {
+        "itemId": 53365,
+        "qty": 1
+      }
+    ],
+    "guest:g_3fowm8pnwf6mrrk7g7x": [],
+    "user:1784452009486": []
+  },
+  "favorites": {
+    "guest:g_72oamldc1zmmrqlm8c2": [],
+    "guest:g_3fowm8pnwf6mrrk7g7x": []
+  },
+  "orders": [
+    {
+      "id": "ORD1784451406808",
+      "ownerKey": "guest:g_3fowm8pnwf6mrrk7g7x",
+      "items": [
+        {
+          "id": 1022,
+          "name": "Butter Chicken",
+          "cat": "Chicken",
+          "restId": 1,
+          "rest": "Indian",
+          "price": 289,
+          "rating": 4.5,
+          "emoji": "🍗",
+          "veg": false,
+          "popular": true,
+          "image": "https://www.themealdb.com/images/media/meals/58oia61564916529.jpg",
+          "source": "fallback",
+          "qty": 1,
+          "lineTotal": 289
+        }
+      ],
+      "totals": {
+        "subtotal": 289,
+        "deliveryFee": 29,
+        "tax": 14,
+        "total": 332
+      },
+      "address": {
+        "name": "Abhishek Gupta",
+        "phone": "+919580690126",
+        "line1": "Dhanha, Harpur Tiwari, Maharajganj",
+        "line2": "na",
+        "city": "Gorakhpur",
+        "pin": "273301",
+        "notes": ""
+      },
+      "payment": "upi",
+      "status": "placed",
+      "createdAt": "2026-07-19T08:56:46.808Z"
+    },
+    {
+      "id": "ORD1784452065806",
+      "ownerKey": "user:1784452009486",
+      "items": [
+        {
+          "id": 53365,
+          "name": "Chinese Orange Chicken",
+          "cat": "Chicken",
+          "restId": 2,
+          "rest": "Chinese",
+          "price": 149,
+          "rating": 3.8,
+          "image": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
+          "emoji": "🍗",
+          "veg": false,
+          "popular": true,
+          "source": "themealdb",
+          "qty": 1,
+          "lineTotal": 149
+        }
+      ],
+      "totals": {
+        "subtotal": 149,
+        "deliveryFee": 29,
+        "tax": 7,
+        "total": 185
+      },
+      "address": {
+        "name": "Abhishek Gupta",
+        "phone": "+919580690126",
+        "line1": "Dhanha, Harpur Tiwari, Maharajganj",
+        "line2": "na",
+        "city": "Gorakhpur",
+        "pin": "273301",
+        "notes": ""
+      },
+      "payment": "cod",
+      "status": "cancelled",
+      "createdAt": "2026-07-19T09:07:45.806Z",
+      "cancelledAt": "2026-07-19T11:04:16.755Z",
+      "tracking": {
+        "current": "cancelled",
+        "steps": [
+          {
+            "key": "cancelled",
+            "label": "Cancelled",
+            "detail": "This order was cancelled.",
+            "active": true,
+            "completed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ORD1784459010060",
+      "ownerKey": "user:1784452009486",
+      "items": [
+        {
+          "id": 1024,
+          "name": "Chicken Biryani",
+          "cat": "Chicken",
+          "restId": 1,
+          "rest": "Indian",
+          "price": 319,
+          "rating": 4.6,
+          "emoji": "🍗",
+          "veg": false,
+          "popular": true,
+          "image": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=900&q=80",
+          "source": "fallback",
+          "qty": 1,
+          "lineTotal": 319
+        },
+        {
+          "id": 1026,
+          "name": "Vegetable Korma",
+          "cat": "Vegetarian",
+          "restId": 1,
+          "rest": "Indian",
+          "price": 259,
+          "rating": 4.3,
+          "emoji": "🥗",
+          "veg": true,
+          "popular": true,
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=80",
+          "source": "fallback",
+          "qty": 1,
+          "lineTotal": 259
+        }
+      ],
+      "totals": {
+        "subtotal": 578,
+        "deliveryFee": 29,
+        "tax": 29,
+        "total": 636
+      },
+      "address": {
+        "name": "Abhishek Gupta",
+        "phone": "+919580690126",
+        "line1": "Dhanha, Harpur Tiwari, Maharajganj",
+        "line2": "",
+        "city": "Gorakhpur",
+        "pin": "273301",
+        "notes": ""
+      },
+      "payment": "cod",
+      "status": "delivered",
+      "tracking": {
+        "current": "delivered",
+        "steps": [
+          {
+            "key": "placed",
+            "label": "Order placed",
+            "detail": "We received your order and it is waiting for the kitchen.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "confirmed",
+            "label": "Kitchen confirmed",
+            "detail": "The kitchen has accepted the order.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "preparing",
+            "label": "Preparing food",
+            "detail": "Your food is being freshly prepared.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "on-the-way",
+            "label": "On the way",
+            "detail": "A rider has picked up the order.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "delivered",
+            "label": "Delivered",
+            "detail": "Enjoy your meal.",
+            "active": true,
+            "completed": false
+          }
+        ]
+      },
+      "createdAt": "2026-07-19T11:03:30.060Z"
+    },
+    {
+      "id": "ORD1784459091334",
+      "ownerKey": "user:1784452009486",
+      "items": [
+        {
+          "id": 53367,
+          "name": "Chicken Fried Rice",
+          "cat": "Chicken",
+          "restId": 2,
+          "rest": "Chinese",
+          "price": 149,
+          "rating": 3.8,
+          "image": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+          "emoji": "🍗",
+          "veg": false,
+          "popular": true,
+          "source": "themealdb",
+          "qty": 1,
+          "lineTotal": 149
+        }
+      ],
+      "totals": {
+        "subtotal": 149,
+        "deliveryFee": 29,
+        "tax": 7,
+        "total": 185
+      },
+      "address": {
+        "name": "Abhishek Gupta",
+        "phone": "+919580690126",
+        "line1": "Dhanha, Harpur Tiwari, Maharajganj",
+        "line2": "",
+        "city": "Gorakhpur",
+        "pin": "273301",
+        "notes": ""
+      },
+      "payment": "cod",
+      "status": "cancelled",
+      "tracking": {
+        "current": "cancelled",
+        "steps": [
+          {
+            "key": "cancelled",
+            "label": "Cancelled",
+            "detail": "This order was cancelled.",
+            "active": true,
+            "completed": true
+          }
+        ]
+      },
+      "createdAt": "2026-07-19T11:04:51.334Z",
+      "cancelledAt": "2026-07-19T11:05:11.931Z"
+    },
+    {
+      "id": "ORD1784459121757",
+      "ownerKey": "user:1784452009486",
+      "items": [
+        {
+          "id": 52956,
+          "name": "Chicken Congee",
+          "cat": "Chicken",
+          "restId": 2,
+          "rest": "Chinese",
+          "price": 149,
+          "rating": 3.8,
+          "image": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+          "emoji": "🍗",
+          "veg": false,
+          "popular": true,
+          "source": "themealdb",
+          "qty": 1,
+          "lineTotal": 149
+        }
+      ],
+      "totals": {
+        "subtotal": 149,
+        "deliveryFee": 29,
+        "tax": 7,
+        "total": 185
+      },
+      "address": {
+        "name": "Abhishek Gupta",
+        "phone": "+919580690126",
+        "line1": "Dhanha, Harpur Tiwari, Maharajganj",
+        "line2": "",
+        "city": "Gorakhpur",
+        "pin": "273301",
+        "notes": ""
+      },
+      "payment": "cod",
+      "status": "cancelled",
+      "tracking": {
+        "current": "cancelled",
+        "steps": [
+          {
+            "key": "cancelled",
+            "label": "Cancelled",
+            "detail": "This order was cancelled.",
+            "active": true,
+            "completed": true
+          }
+        ]
+      },
+      "createdAt": "2026-07-19T11:05:21.757Z",
+      "cancelledAt": "2026-07-19T11:05:34.548Z"
+    },
+    {
+      "id": "ORD1784459145518",
+      "ownerKey": "user:1784452009486",
+      "items": [
+        {
+          "id": 53365,
+          "name": "Chinese Orange Chicken",
+          "cat": "Chicken",
+          "restId": 2,
+          "rest": "Chinese",
+          "price": 149,
+          "rating": 3.8,
+          "image": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
+          "emoji": "🍗",
+          "veg": false,
+          "popular": true,
+          "source": "themealdb",
+          "qty": 1,
+          "lineTotal": 149
+        }
+      ],
+      "totals": {
+        "subtotal": 149,
+        "deliveryFee": 29,
+        "tax": 7,
+        "total": 185
+      },
+      "address": {
+        "name": "Abhishek Gupta",
+        "phone": "+919580690126",
+        "line1": "Dhanha, Harpur Tiwari, Maharajganj",
+        "line2": "",
+        "city": "Gorakhpur",
+        "pin": "273301",
+        "notes": ""
+      },
+      "payment": "cod",
+      "status": "delivered",
+      "tracking": {
+        "current": "delivered",
+        "steps": [
+          {
+            "key": "placed",
+            "label": "Order placed",
+            "detail": "We received your order and it is waiting for the kitchen.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "confirmed",
+            "label": "Kitchen confirmed",
+            "detail": "The kitchen has accepted the order.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "preparing",
+            "label": "Preparing food",
+            "detail": "Your food is being freshly prepared.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "on-the-way",
+            "label": "On the way",
+            "detail": "A rider has picked up the order.",
+            "active": true,
+            "completed": true
+          },
+          {
+            "key": "delivered",
+            "label": "Delivered",
+            "detail": "Enjoy your meal.",
+            "active": true,
+            "completed": false
+          }
+        ]
+      },
+      "createdAt": "2026-07-19T11:05:45.519Z"
+    }
+  ],
+  "meta": {
+    "lastSync": "2026-07-19T18:05:39.490Z"
+  }
+}
